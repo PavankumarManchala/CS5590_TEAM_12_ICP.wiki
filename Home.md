@@ -1,10 +1,13 @@
-Installed and created account in GitHub and Webstorm.
+# Installed and created account in GitHub and Webstorm.
 https://github.com/PavankumarManchala/CS5590_TEAM_12_ICP/blob/master/source/githubimg.JPG
 https://github.com/PavankumarManchala/CS5590_TEAM_12_ICP/blob/master/source/webstorminstalled.JPG
-Created a repository in GitHub. 
-Initially created a basic HTML program to use concepts about headers, paragraphs, ordered lists, unordered lists and divs. Then created
+Created a repository in GitHub and pushed the codes and outputs into the Github. 
 
-#downloaded the source code and added notification icon, my image in the right corner of the page, and recently opened tabs
-below the search bars of google.
+# Task1
+Initially created a basic HTML program to use concepts about headers, paragraphs, ordered lists, unordered lists and divs for the first task. 
 
-#drawn "Tic Tac Toe" game board using css elements with the help of table elements.
+# Task2
+In the second task, downloaded the source code and inserted notification icon & signin image instead of signin button, and recently opened tabs just beneath the google search button by removing two default buttons(ggogle search, I'm feeling lucky).
+
+# Task3
+Edited the referenced Tic-Tac-Toe code by making necessary changes to remove the borders.
