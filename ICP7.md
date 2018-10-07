@@ -5,16 +5,17 @@
 
 ### 2. Collapse and expand
 The collapse and expand are performed on nodes, the main logic is based on presence of children and parent to the node.
+
 function collapse(d) {
-        if (d.children) {
-            d._children = d.children;
-            d._children.forEach(collapse);
-            d.children = null;
-        }
-    }
+if (d.children) {
+d._children = d.children;
+d._children.forEach(collapse);
+d.children = null;
+}
+}
 
 function expand(d) {
-        if (d._children) {
+            if (d._children) {
             d.children = d._children;
             d.children.forEach(expand);
             d._children = null;
