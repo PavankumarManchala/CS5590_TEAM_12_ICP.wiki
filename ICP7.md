@@ -4,7 +4,7 @@
 ![](https://github.com/PavankumarManchala/CS5590_TEAM_12_ICP/blob/master/ICP7/documentation/zoom.png)
 
 ### 2. Collapse and expand
-    The collapse and expand are performed on nodes, the main logic is based on presence of children and parent to the node.
+The collapse and expand are performed on nodes, the main logic is based on presence of children and parent to the node.
 function collapse(d) {
         if (d.children) {
             d._children = d.children;
@@ -13,7 +13,7 @@ function collapse(d) {
         }
     }
 
-    function expand(d) {
+function expand(d) {
         if (d._children) {
             d.children = d._children;
             d.children.forEach(expand);
@@ -26,9 +26,9 @@ The output is shown below
 ![](https://github.com/PavankumarManchala/CS5590_TEAM_12_ICP/blob/master/ICP7/documentation/collapse2.png)
 
 3. Drag-drop
-   To create this initialize function initiateDrag and pass parameters from parent node to target node.
+To create this initialize function initiateDrag and pass parameters from parent node to target node.
 
-    function initiateDrag(d, domNode) {
+function initiateDrag(d, domNode) {
         draggingNode = d;
         d3.select(domNode).select('.ghostCircle').attr('pointer-events', 'none');
         d3.selectAll('.ghostCircle').attr('class', 'ghostCircle show');
