@@ -6,6 +6,7 @@
 5. Test the Sensor.
 
 The Home page of the app is like this.
+
 ![](https://github.com/tarunteja04/web-programming/blob/master/mobile%20icp%204/Documentation/Main.PNG?raw=true)
 
 1. Display Location:
