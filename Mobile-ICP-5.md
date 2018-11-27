@@ -12,6 +12,7 @@ The code for the update and delete features is shown below.
 # Task 2 : To design an Android application using Firebase Database.
 The Homepage of the app looks as follows.
 ![](https://github.com/PavankumarManchala/CS5590_TEAM_12_ICP/blob/master/Mobile%20Icp%205/Firebase/Documentation/1.PNG)
+
 The login and signup features are added to the app using firebase database.
 ![](https://github.com/PavankumarManchala/CS5590_TEAM_12_ICP/blob/master/Mobile%20Icp%205/Firebase/Documentation/2.PNG)
 ![](https://github.com/PavankumarManchala/CS5590_TEAM_12_ICP/blob/master/Mobile%20Icp%205/Firebase/Documentation/3.PNG)
