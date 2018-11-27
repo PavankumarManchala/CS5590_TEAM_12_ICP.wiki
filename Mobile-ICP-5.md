@@ -16,3 +16,5 @@ The Homepage of the app looks as follows.
 The login and signup features are added to the app using firebase database.
 ![](https://github.com/PavankumarManchala/CS5590_TEAM_12_ICP/blob/master/Mobile%20Icp%205/Firebase/Documentation/2.PNG)
 ![](https://github.com/PavankumarManchala/CS5590_TEAM_12_ICP/blob/master/Mobile%20Icp%205/Firebase/Documentation/3.PNG)
+
+The logout option brings back to the homepage.
